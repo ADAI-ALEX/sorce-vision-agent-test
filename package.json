@@ -1,0 +1,30 @@
+{
+  "name": "sorce-vision-agent",
+  "version": "1.0.0",
+  "description": "Local, zero-cost, vision-style coordinate browser automation agent with a 10-page benchmarking suite.",
+  "private": true,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start:server": "ts-node src/server.ts",
+    "solver:service": "ts-node src/solver-service.ts",
+    "build:templates": "ts-node src/build-templates.ts",
+    "agent": "ts-node src/agent.ts",
+    "benchmark": "ts-node src/benchmark.ts"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.0",
+    "jimp": "0.22.12",
+    "playwright": "^1.40.0",
+    "svg-captcha": "^1.4.0",
+    "tesseract.js": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.0",
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.4.0"
+  }
+}
